@@ -11,7 +11,7 @@ lab was done in class on packet tracer
 - ping pc1 from pc0
 - screenshot console confirming connectivity
 
-## Questions \
+## Questions
 how do you deploy workstations and switches in Packet Tracer? \
 ***drag from the menus of workstations and switches***
 
