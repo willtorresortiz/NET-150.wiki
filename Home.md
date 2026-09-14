@@ -7,3 +7,5 @@
 ## Week 2
 - [Lab 2.1](lab-2.1)
 - [Lab 2.2](lab-2.2)
+## Week 3
+- [Lab 3.1](lab-3.1)
