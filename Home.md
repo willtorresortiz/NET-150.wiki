@@ -10,3 +10,5 @@
 ## Week 3
 - [Lab 3.1](lab-3.1)
 - [Lab 3.2](lab-3.2)
+## Week 4
+- [Lab 4.2 Tech Journal](lab-4.2)
