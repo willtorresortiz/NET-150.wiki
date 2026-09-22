@@ -12,3 +12,5 @@
 - [Lab 3.2](lab-3.2)
 ## Week 4
 - [Lab 4.2 Tech Journal](lab-4.2)
+## Week 5
+- [Lab 5.1 Routing Lab](lab-5.1)
