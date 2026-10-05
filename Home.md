@@ -14,3 +14,5 @@
 - [Lab 4.2 Tech Journal](lab-4.2)
 ## Week 5
 - [Lab 5.1 Routing Lab](lab-5.1)
+## Week 6
+- [Lab 6.1 VLSM](lab-6.1)
