@@ -18,3 +18,4 @@
 - [Lab 6.1 VLSM](lab-6.1)
 ## Week 8
 - [Lab 8.1 Static Routing](lab-8.1)
+- [Lab 8.2 Static Routing, Part II](lab-8.2)
