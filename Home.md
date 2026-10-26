@@ -20,4 +20,5 @@
 - [Lab 8.1 Static Routing](lab-8.1)
 - [Lab 8.2 Static Routing, Part II](lab-8.2)
 ## Week 9
-- [Labe 9.1 RIP Lab](lab-9.1)
+- [Lab 9.1 RIP Lab](lab-9.1)
+- [Lab 9.2 OSPF Lab](lab-9.2)
