@@ -22,3 +22,5 @@
 ## Week 9
 - [Lab 9.1 RIP Lab](lab-9.1)
 - [Lab 9.2 OSPF Lab](lab-9.2)
+## Week 10
+- [Lab 10.1 Simple Routing Lab](lab-10.1)
