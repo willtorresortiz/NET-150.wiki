@@ -26,3 +26,4 @@
 - [Lab 10.1 Simple Routing Lab](lab-10.1)
 - [Lab 10.2 Observing ARP in Packet Tracer](lab-10.2)
 - [Lab 10.3 Simple 2-Network Packet Tracer](lab-10.3)
+- [Lab 10.4 DHCP and Sniffing HTTP Traffic](lab-10.4)
