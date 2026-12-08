@@ -4,8 +4,6 @@
 **Scope:** The six topic areas in the instructor's *Final Exam Study Guide* assignment. Each one has its own numbered section below.
 **Exam rule (Dec 1 correction):** during the final you may use only the Tech Journal and class materials, and no mind map. This guide is for studying and review *before* the exam.
 
-> **Drafting note:** Claude drafted this page from my Tech Journal labs plus public RFCs and vendor documentation. I'm reviewing it and rewriting parts in my own words. All addresses, MACs and outputs are invented practice data using private or documentation ranges. Outputs marked *example* show the normal format and were not captured from a live device.
-
 ---
 
 ## 10-minute quick reference
